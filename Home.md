@@ -7,12 +7,17 @@ Here,imported pandas and after reading dataset ,i have mapped the column row val
 ![](https://github.com/Sree261eee/Pyton_ICP4/blob/main/screenshots/Prob1.JPG)
 
 
+**Prob2**
 
-Here,imported required sklearn modules , and then we have taken "type" column as predicted column i.e, train_y and remaining values as train_x,later we used test_split for dividing the data into 2 parts by giving test size as 0.2 ,so that using GaussianNB model we trained 80% of data by naming as train_x and train_y,remaining 30% as test_x and test_y ,so that we can predict test_y values by giving test_x values to model ->later found the accuracy using ,metrics module and classification report,we get details of 7 labels or classes of precision,recall etc
+Here,imported required sklearn modules , and then we have taken "type" column as predicted column i.e, train_y and remaining values as train_x,later we used test_split for dividing the data into 2 parts by giving test size as 0.3 ,so that using GaussianNB model we trained 70% of data by naming as train_x and train_y,remaining 30% as test_x and test_y ,so that we can predict test_y values by giving test_x values to model ->later found the accuracy using ,metrics module and classification report,we get details of 7 labels or classes of precision,recall etc
 
 ![](https://github.com/Sree261eee/Pyton_ICP4/blob/main/screenshots/Prob2.JPG)
 
-->The same thing we have done with SVM model using linear kernel ,and we got more accuracy compare to naive bayes in svm all features are related to each other ,whereas in naive bayes,features are independent to each other thatswhy svm has got more accuracy
+
+
+**Prob3**
+
+The same thing we have done with SVM model using linear kernel ,and we got more accuracy compare to naive bayes in svm all features are related to each other ,whereas in naive bayes,features are independent to each other that's why svm has got more accuracy
 
 ![](https://github.com/Sree261eee/Pyton_ICP4/blob/main/screenshots/Prob3.JPG)
 
@@ -21,4 +26,5 @@ Here,imported required sklearn modules , and then we have taken "type" column as
 
 Here I'm uploading youtube link
 
+https://youtu.be/N4uL7993Jmw
 
